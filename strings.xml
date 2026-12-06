@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Countdown</string>
+    <string name="widget_description">Shows the remaining time of one of your countdowns.</string>
+    <string name="widget_missing">Timer not found</string>
+    <string name="widget_tap_to_choose">Tap to choose a timer</string>
+</resources>
